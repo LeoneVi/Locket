@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "Leone-Vi-3@proton.me",
+        "Name": "LeoneVi"
+      }
+    ],
+    "Category": "Graphics",
+    "Description": "Frame pictures of your beloved",
+    "Icon": "emblem-favorite-symbolic",
+    "Id": "org.kde.locket",
+    "Name": "Locket",
+    "Version": "1",
+    "Website": "https://github.com/LeoneVi/Locket",
+    "BugReportUrl": "https://github.com/LeoneVi/Locket/issues"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPackageStructure": "Plasma/Applet"
+}
